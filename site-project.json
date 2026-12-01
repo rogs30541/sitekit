@@ -1,0 +1,27 @@
+{
+  "schema": "site-project/1.0",
+  "project": { "name": "SiteKit（AIGC創客架站套件）", "client": "自有產品", "industry": "架站套件／電商與課程", "folder": "D:\\claude\\軟體開發\\AIGC創客架站套件" },
+  "version": 1,
+  "stack": "pwa",
+  "features": ["payment", "invoice", "member", "blog"],
+  "stages": {
+    "s1_foundation": { "status": "done", "outputs": ["docs/參考站拆解-airuru-inshow.md"] },
+    "s2_requirements": { "status": "skipped", "outputs": [], "sitemap": "", "pages": [] },
+    "s3_planning": { "status": "doing", "outputs": ["docs/部署方案重規劃-2026-12.md"], "brand": { "colors": {}, "fonts": {} }, "template": "" },
+    "s4_design": { "status": "skipped", "outputs": [], "copy": {}, "visuals": [] },
+    "s5_deploy": { "status": "todo", "route": "C", "url": "", "qa_report": "" },
+    "s6_post_launch": { "status": "todo", "reports": [] }
+  },
+  "jury": { "passed": false, "grades": {}, "rounds": 0, "report": "" },
+  "feedback": [],
+  "external_calls": [],
+  "history": [
+    { "date": "2026-12-01", "stage": "s1_foundation", "action": "拆解 airuru.com.tw 與 platform.inshow.shop 的架站架構與主機平台（website-teardown-analyzer＋web-architecture-classifier）" },
+    { "date": "2026-12-01", "stage": "s3_planning", "action": "部署主線改為自有 VPS 單機（inShow 型），Cloudflare Workers 殼降為備選；等使用者提供 VPS 與網域資訊" }
+  ],
+  "notes": [
+    "stack 欄位只有 wp／onepage／pwa 三種，SiteKit 是既有的 Next＋NestJS 自建系統，暫記 pwa（路線 C），實際部署用 deploy/compose，不走 pwa-firebase-deploy。",
+    "s2、s4 標 skipped：這次只做主機與部署規劃，沒有新的需求訪談與文案視覺。",
+    "jury.passed=false：正式站放上對外內容、上線前要先過大眾評分關卡。"
+  ]
+}
